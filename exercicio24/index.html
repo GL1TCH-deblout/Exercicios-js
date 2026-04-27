@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semáforo</title>
+    <style>
+        .semaforo {
+            width: 100px;
+            background-color: #333;
+            border-radius: 15px;
+            padding: 15px;
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        .luz {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: #555;
+            transition: background-color 0.3s;
+        }
+        .luz.vermelho-ativo {
+            background-color: red;
+            box-shadow: 0 0 20px red;
+        }
+        .luz.amarelo-ativo {
+            background-color: yellow;
+            box-shadow: 0 0 20px yellow;
+        }
+        .luz.verde-ativo {
+            background-color: green;
+            box-shadow: 0 0 20px green;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Semáforo</h1>
+        <div class="semaforo">
+            <div class="luz" id="vermelho"></div>
+            <div class="luz" id="amarelo"></div>
+            <div class="luz" id="verde"></div>
+        </div>
+        <button onclick="iniciarSemaforo()">Iniciar</button>
+        <button onclick="pararSemaforo()">Parar</button>
+        <p><div id="resultado"></div></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
